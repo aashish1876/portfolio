@@ -20,7 +20,7 @@ export const PROJECTS: Project[] = [
     longDescription: 'Weather Forecast is a modern weather application that provides real-time weather data, forecasts, and detailed meteorological information. The application offers accurate weather predictions, location-based services, and an intuitive user interface for checking current conditions and future forecasts.',
     image: 'https://picsum.photos/seed/weather/1200/800',
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Weather API'],
-    link: 'https://weatherforcast-ash.vercel.app/weather'
+    link: 'https://weatherforcast-ash.vercel.app'
   },
   {
     id: '3',
